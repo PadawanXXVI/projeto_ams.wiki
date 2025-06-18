@@ -46,6 +46,7 @@ Nesta fase da metodologia CRISP-DM, exploramos e compreendemos os dados disponí
 ### 🔁 Transformação para binário:
 ```python
 df['Class'] = df['Class'].apply(lambda x: 1 if x == 'L' else 0)
+```
 
 ---
 
@@ -59,8 +60,10 @@ Identificação de variáveis potencialmente informativas para a predição
 Exemplo de gráfico de barras gerado:
 ```python
 df["Class"].value_counts().plot(kind='bar', title="Distribuição da variável-alvo")
+```
 
 ---
+
 ✅ Conclusões desta fase
 O dataset é limpo, completo e equilibrado para fins educacionais
 
