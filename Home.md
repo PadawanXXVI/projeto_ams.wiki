@@ -23,19 +23,19 @@ O projeto segue rigorosamente a metodologia **CRISP-DM**, cobrindo todas as suas
 Navegue pelos tópicos abaixo para acompanhar detalhadamente o desenvolvimento deste projeto:
 
 ### 🔸 Metodologia CRISP-DM
-- [Fase 1 – Entendimento do Negócio](Fase-1:-Entendimento-do-Negócio)
-- [Fase 2 – Entendimento dos Dados](Fase-2:-Entendimento-dos-Dados)
-- [Fase 3 – Preparação dos Dados](Fase-3:-Prepara%C3%A7%C3%A3o-dos-Dados)
-- [Fase 4 – Modelagem dos Algoritmos](Fase-4:-Modelagem-dos-Algoritmos)
-- [Fase 5 – Avaliação do Modelo](Fase-5:-Avalia%C3%A7%C3%A3o-do-Modelo)
-- [Fase 6 – Implantação e Persistência](Fase-6:-Implanta%C3%A7%C3%A3o-e-Persist%C3%AAncia)
+- [Fase 1 – Entendimento do Negócio](Fase-1-Entendimento-do-Negocio)
+- [Fase 2 – Entendimento dos Dados](Fase-2-Entendimento-dos-Dados)
+- [Fase 3 – Preparação dos Dados](Fase-3-Preparacao-dos-Dados)
+- [Fase 4 – Modelagem dos Algoritmos](Fase-4-Modelagem-dos-Algoritmos)
+- [Fase 5 – Avaliação do Modelo](Fase-5-Avaliacao-do-Modelo)
+- [Fase 6 – Implantação e Persistência](Fase-6-Implantacao-e-Persistencia)
 
 ### 🧰 Infraestrutura e Execução
-- [Ambiente Virtual, Dependências e Requirements](Ambiente-Virtual,-Depend%C3%AAncias-e-Requirements)
+- [Ambiente Virtual, Dependências e Requirements](Ambiente-Virtual-Dependencias-e-Requirements)
 - [Versionamento com Git e GitHub](Versionamento-com-Git-e-GitHub)
 
 ### 📌 Extras
-- [Conclusão e Próximos Passos](Conclus%C3%A3o-e-Pr%C3%B3ximos-Passos)
+- [Conclusão e Próximos Passos](Conclusao-e-Proximos-Passos)
 
 ---
 
@@ -74,5 +74,3 @@ Navegue pelos tópicos abaixo para acompanhar detalhadamente o desenvolvimento d
 ## 🧭 Como contribuir
 
 Este é um projeto acadêmico de avaliação final. No entanto, colaborações, comentários ou sugestões serão bem-vindas via Issues ou Pull Requests no [repositório oficial](https://github.com/PadawanXXVI/projeto_ams).
-
----
