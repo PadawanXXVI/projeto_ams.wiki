@@ -23,19 +23,20 @@ O projeto segue rigorosamente a metodologia **CRISP-DM**, cobrindo todas as suas
 Navegue pelos tópicos abaixo para acompanhar detalhadamente o desenvolvimento deste projeto:
 
 ### 🔸 Metodologia CRISP-DM
-- [Fase 1 – Entendimento do Negócio](Fase-1-Entendimento-do-Negocio)
+- [Fase 1 – Entendimento do Negocio](Fase-1-Entendimento-do-Negocio)
 - [Fase 2 – Entendimento dos Dados](Fase-2-Entendimento-dos-Dados)
-- [Fase 3 – Preparação dos Dados](Fase-3-Preparacao-dos-Dados)
+- [Fase 3 – Preparacao dos Dados](Fase-3-Preparacao-dos-Dados)
 - [Fase 4 – Modelagem dos Algoritmos](Fase-4-Modelagem-dos-Algoritmos)
-- [Fase 5 – Avaliação do Modelo](Fase-5-Avaliacao-do-Modelo)
-- [Fase 6 – Implantação e Persistência](Fase-6-Implantacao-e-Persistencia)
+- [Fase 5 – Avaliacao do Modelo](Fase-5-Avaliacao-do-Modelo)
+- [Fase 6 – Implantacao e Persistencia](Fase-6-Implantacao-e-Persistencia)
 
-### 🧰 Infraestrutura e Execução
-- [Ambiente Virtual, Dependências e Requirements](Ambiente-Virtual-Dependencias-e-Requirements)
+### 🧰 Infraestrutura e Execucao
+- [Ambiente Virtual, Dependencias e Requirements](Ambiente-Virtual-Dependencias-e-Requirements)
 - [Versionamento com Git e GitHub](Versionamento-com-Git-e-GitHub)
 
 ### 📌 Extras
-- [Conclusão e Próximos Passos](Conclusao-e-Proximos-Passos)
+- [Conclusao e Proximos Passos](Conclusao-e-Proximos-Passos)
+- [Interface com Streamlit](Interface-com-Streamlit)
 
 ---
 
